@@ -6,6 +6,10 @@ Dated updates and reporting relevant to the River Great Ouse at Ely. Follow each
 
 Today we launch this independent campaign for a cleaner, healthier River Great Ouse at Ely. Our first priority is to make it easier to report suspected pollution accurately and promptly. If you see a problem, note where and when it happened and [report it safely]({{ '/help/' | relative_url }}).
 
+## 11 December 2026 — East Anglia river flows remained below average
+
+The Environment Agency’s November water-situation summary, updated on 11 December, said all East Anglia river-flow sites were below their long-term averages for the time of year, with particularly low flows in central East Anglia. This is regional monitoring context, not a measurement for the Great Ouse at Ely. ([Environment Agency](https://www.gov.uk/government/publications/water-situation-local-area-reports/east-anglia-water-situation-november-2026-summary))
+
 ## 6 November 2026 — ICES advises zero eel catches for 2027
 
 The International Council for the Exploration of the Sea (ICES) advises that, under the precautionary approach, there should be zero European eel catches in all habitats in 2027. Its advice covers recreational and commercial catches, including glass eels caught for restocking and aquaculture. This is scientific advice, not itself a local river rule. ([ICES advice](https://asd.ices.dk/viewAdvice/7270); [dated report on its publication](https://www.ccb.se/when-is-management-of-european-eel-going-to-catch-up-with-scientific-advice))
@@ -25,10 +29,6 @@ The Cam and Ely Ouse Catchment Partnership reported that the Environment Agency 
 ## 12 June 2025 — Environment Agency launches online incident reporting
 
 The Environment Agency announced a GOV.UK service for reporting water pollution and odour problems in England, alongside its existing incident hotline. Use the [online water-pollution service](https://www.gov.uk/report-water-pollution) for suspected pollution in the Great Ouse; call **0800 80 70 60** if you cannot use it. ([Environment Agency](https://environmentagency.blog.gov.uk/2025/06/12/how-can-i-report-water-pollution-and-odour-problems-online-new-service-puts-environmental-action-at-your-fingertips/))
-
-## 11 December 2026 — East Anglia river flows remained below average
-
-The Environment Agency’s November water-situation summary, updated on 11 December, said all East Anglia river-flow sites were below their long-term averages for the time of year, with particularly low flows in central East Anglia. This is regional monitoring context, not a measurement for the Great Ouse at Ely. ([Environment Agency](https://www.gov.uk/government/publications/water-situation-local-area-reports/east-anglia-water-situation-november-2026-summary))
 
 ## 16 May 2024 — Ely’s eel heritage and conservation
 
