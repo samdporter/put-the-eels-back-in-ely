@@ -1,0 +1,10 @@
+---
+layout: page
+title: How I can help
+permalink: /help/
+kicker: 05 / TAKE PART
+---
+{% capture article %}{% include_relative content/help.md %}{% endcapture %}{{ article | markdownify }}
+{% if site.campaign_email and site.campaign_email != empty %}
+<p>Get in touch with the campaign: <a href="mailto:{{ site.campaign_email }}">{{ site.campaign_email }}</a>.</p>
+{% endif %}

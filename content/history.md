@@ -1,0 +1,17 @@
+# History of the Ouse and Ely
+
+Ely’s story has always been shaped by water. The city stands on an island of higher ground in the Fens, beside the River Great Ouse: for centuries the river and wetlands were routes, workplaces and sources of food. The name “Ely” is traditionally linked to “island of eels”, a reminder of how closely the city’s identity is tied to its fenland setting. ([East Cambridgeshire District Council’s Eel Trail](https://eastcambs.gov.uk/sites/default/files/2024-11/Ely_Eel_Trail_Leaflet%20AC%20checked.pdf); [British Geological Survey](https://webapps.bgs.ac.uk/memoirs/docs/B01610.html))
+
+## A river town in the Fens
+
+Before large-scale drainage, Ely was surrounded by marshes and waterways. Eels were part of local diets and trade, and medieval fen communities depended on fishing, fowling and reed cutting. The Great Fen’s history records, for example, a 12th-century rent of 3,000 eels paid by the monks of Ramsey to Peterborough for permission to quarry stone. ([The Great Fen: A brief history](https://www.greatfen.org.uk/about-great-fen/heritage/brief-history-great-fen))
+
+From the 17th century, successive drainage works reshaped the Fens. New channels carried water north more quickly, turning wetlands into farmland and changing the habitats and livelihoods linked to them. Drainage did not end Ely’s relationship with water; it made that relationship more engineered and more dependent on managed channels, sluices and embankments. ([The Great Fen: A brief history](https://www.greatfen.org.uk/about-great-fen/heritage/brief-history-great-fen); [Middle Level Commissioners](https://middlelevel.gov.uk/wp-content/uploads/2017/08/Middle-Level-Booklet-Oct-2013.pdf#page=3))
+
+The river has also been a working route. The Great Ouse was navigable in the medieval period, but a 1618 survey described obstructions and weeds along parts of the river. Navigation improvements followed, and the river remained important for moving goods through the fenland network. ([Cambridge University Press, *The Navigation of the Great Ouse between St Ives and Bedford in the Seventeenth Century*](https://www.cambridge.org/core/books/abs/navigation-of-the-great-ouse-between-st-ives-and-bedford-in-the-seventeenth-century/introduction/3F5133F9C7B43D4CAD24258F980D7EF4))
+
+## Eels and Ely
+
+Eels were once a familiar food and a source of income in Ely. The city’s Eel Trail describes a reputation that drew buyers from London, as well as local dishes such as eel pie and eel stew. The fishing tradition is part of the city’s living heritage, even as commercial catches have dwindled. ([East Cambridgeshire District Council’s Eel Trail](https://eastcambs.gov.uk/sites/default/files/2024-11/Ely_Eel_Trail_Leaflet%20AC%20checked.pdf); [Ely Museum](https://www.elymuseum.org.uk/wp-content/uploads/2020/04/Eeeels.pdf))
+
+Today, the river remains a managed waterway for navigation and flood control, as well as a habitat and a place for recreation. Ely’s eel story is therefore not only a memory of abundance: it is a reason to care for the river and make its routes and habitats more welcoming to wildlife. ([Environment Agency: River Great Ouse navigation](https://www.gov.uk/guidance/river-great-ouse-bridge-heights-locks-and-facilities); [East Cambridgeshire District Council, Ely Country Park walk](https://www.eastcambs.gov.uk/sites/default/files/2024-10/Ely%20Country%20Park%20Walk%20Leaflet.pdf))

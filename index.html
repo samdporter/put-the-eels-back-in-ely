@@ -1,0 +1,28 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="hero-image" role="img" aria-label="Illustration of the River Great Ouse, Ely Cathedral and an eel beneath the water"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-content wrap">
+    <p class="eyebrow hero-eyebrow"><span></span> A community campaign for the Great Ouse</p>
+    <h1>Put the eels<br><em>back in Ely.</em></h1>
+    <p class="hero-copy">A healthier river is possible. Let’s stand up for the water, wildlife and community that make this place home.</p>
+    <div class="hero-actions"><a class="button button-light" href="{{ '/about/' | relative_url }}">Discover our story <span aria-hidden="true">↗</span></a><a class="text-link light-link" href="{{ '/help/' | relative_url }}">Be part of it <span aria-hidden="true">↗</span></a></div>
+  </div>
+  <div class="hero-bottom wrap"><span>ELY, CAMBRIDGESHIRE</span><span>SCROLL TO EXPLORE ↓</span></div>
+</section>
+<section class="intro wrap section-space">
+  <div class="section-label"><span>01 / THE RIVER</span><span class="label-line"></span></div>
+  <div class="intro-grid"><h2>A river runs<br><em>through us.</em></h2><div><p class="lead">The Great Ouse is part of Ely’s story. It’s time to be part of its future.</p><p>From the creatures beneath the surface to the people who walk its banks, a thriving river matters to us all. We’re bringing people together to learn, care and speak up for a healthier Ouse.</p><a class="under-link" href="{{ '/about/' | relative_url }}">Get to know the campaign <span>↗</span></a></div></div>
+</section>
+<section class="story-section">
+  <div class="wrap"><div class="section-heading"><div><p class="eyebrow">A place worth caring for</p><h2>There’s more beneath<br><em>the surface.</em></h2></div><p>Get to know the river, its history and the extraordinary creature traditionally linked to our city’s name.</p></div>
+  <div class="story-grid">
+    <a class="story-card card-history" href="{{ '/history/' | relative_url }}"><span class="card-num">01 / OUR PLACE</span><div><span class="card-kicker">Then &amp; now</span><h3>A city shaped<br>by water</h3><span class="card-arrow">↗</span></div></a>
+    <a class="story-card card-eel" href="{{ '/eels/' | relative_url }}"><span class="card-num">02 / OUR WILDLIFE</span><div><span class="card-kicker">Meet the locals</span><h3>The remarkable<br>European eel</h3><span class="card-arrow">↗</span></div></a>
+    <a class="story-card card-today" href="{{ '/how-we-got-here/' | relative_url }}"><span class="card-num">03 / OUR RIVER</span><div><span class="card-kicker">The bigger picture</span><h3>How we<br>got here</h3><span class="card-arrow">↗</span></div></a>
+  </div></div>
+</section>
+<section class="news-section wrap section-space"><div class="section-label"><span>02 / FROM THE RIVERBANK</span><span class="label-line"></span></div><div class="news-grid"><div><p class="eyebrow">The latest</p><h2>Notes from<br><em>the Ouse.</em></h2><p>Stories, updates and useful reading for people who care about our river.</p><a class="under-link" href="{{ '/news/' | relative_url }}">All river notes <span>↗</span></a></div><div class="news-preview">{% capture news_content %}{% include_relative content/news.md %}{% endcapture %}{{ news_content | markdownify }}</div></div></section>
+<section class="join-band"><div class="wrap join-inner"><div><p class="eyebrow">Small actions, shared purpose</p><h2>Every river has a future.<br><em>Let’s shape this one.</em></h2></div><a class="button button-dark" href="{{ '/help/' | relative_url }}">See how you can help <span aria-hidden="true">↗</span></a></div></section>

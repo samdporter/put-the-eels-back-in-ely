@@ -1,0 +1,12 @@
+title: Put the eels back in Ely
+description: A community campaign for a healthier River Great Ouse in Ely.
+baseurl: /put-the-eels-back-in-ely
+url: https://samdporter.github.io
+markdown: kramdown
+exclude:
+  - README.md
+  - scripts
+  - preview
+  - generated_images
+# Add a campaign address when one is ready. Leave empty to hide the contact link.
+campaign_email: ""
