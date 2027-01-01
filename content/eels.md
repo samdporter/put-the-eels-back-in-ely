@@ -1,10 +1,10 @@
 # Eels and the Great Ouse
 
-Ely’s connection with eels is part of the city’s story. The River Great Ouse is also a route that young European eels must navigate as they move from the sea into freshwater habitat.
+Ely’s connection with eels is part of the city’s story. Young European eels can enter the River Great Ouse as they move from the sea into freshwater habitat.
 
 ## A remarkable migration
 
-European eels begin their lives far out in the Atlantic and migrate towards European rivers. Young eels, called elvers, enter freshwater and grow there before migrating back to the sea. Some eels remain in coastal waters during their growth phase, and migration routes vary: tracking work documented different silver-eel routes out of North Sea river catchments ([Scientific Reports, 2022](https://www.nature.com/articles/s41598-021-04052-7)). Weirs, sluices and other barriers can restrict movement; eel passes provide a route around or over some structures ([Environment Agency](https://www.gov.uk/government/news/eels-have-arrived-at-the-great-ouse)).
+European eels begin their lives far out in the Atlantic and migrate towards European rivers. Eels reach rivers as glass eels; young freshwater-moving eels are called elvers. They grow before migrating back to the sea. Some eels remain in coastal waters during their growth phase, and migration routes vary: tracking work documented different silver-eel routes out of North Sea river catchments ([Scientific Reports, 2022](https://pubmed.ncbi.nlm.nih.gov/35013394/)). Weirs, sluices and other barriers can restrict movement; eel passes provide a route around or over some structures ([Environment Agency](https://www.gov.uk/government/news/eels-have-arrived-at-the-great-ouse)).
 
 ## A species in trouble
 

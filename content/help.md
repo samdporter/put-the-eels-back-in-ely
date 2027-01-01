@@ -20,6 +20,10 @@ If you choose to pick up litter on a public path, wear sturdy footwear and glove
 
 Be specific and factual: record what you saw, where and when. Separate what you observed from what you suspect, and keep any report reference number. If the problem is still happening or there is immediate danger, call the Environment Agency incident hotline.
 
+## Help build a clearer local picture
+
+Our campaign commitments are to publish an annual record of water quality and discharges from every outlet we identify, map eel-migration barriers from Ely to the sea, and establish repeatable local eel monitoring with qualified conservation partners. These are planned steps, not work already completed. Read the [current progress and initial route inventory]({{ '/progress/' | relative_url }}) and [check the source notes]({{ '/evidence/' | relative_url }}). If you contact a responsible organisation about a local issue, ask for the location, date, monitoring or investigation result, and any public report or reference number. Those details can help make a public evidence record more useful.
+
 ## Ask decision-makers to act
 
 For river pollution and incident response, contact the [Environment Agency](https://www.gov.uk/report-water-pollution); suspected sewage can also be reported to [Anglian Water](https://www.anglianwater.co.uk/help-and-advice/report-a-pollution). For litter on a public riverbank, contact [East Cambridgeshire District Council](https://eastcambs.gov.uk/services/services/waste-and-recycling/clean-streets). To raise a wider local concern, use the council’s [district councillor directory](https://eastcambs.gov.uk/about-council/councillors-and-committees/district-councillor-directory) and [City of Ely Council directory](https://eastcambs.gov.uk/about-council/councillors-and-committees/parish-council-directory/city-ely-council) to find the right representatives. Ely and East Cambridgeshire’s MP is listed on the [UK Parliament constituency page](https://members.parliament.uk/constituency/4039/overview).

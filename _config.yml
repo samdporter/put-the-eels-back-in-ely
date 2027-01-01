@@ -8,5 +8,7 @@ exclude:
   - scripts
   - preview
   - generated_images
+  - input
+  - content.md
 # Add a campaign address when one is ready. Leave empty to hide the contact link.
 campaign_email: ""

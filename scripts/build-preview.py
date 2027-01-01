@@ -7,6 +7,7 @@ out = root / 'preview' / 'put-the-eels-back-in-ely'
 if out.exists(): shutil.rmtree(out)
 out.mkdir(parents=True)
 shutil.copytree(root / 'assets', out / 'assets')
+shutil.copytree(root / 'data', out / 'data')
 base = '/put-the-eels-back-in-ely'
 def front(path):
     data = path.read_text()
@@ -28,10 +29,10 @@ def render(text, meta):
     return text
 layout = front(root / '_layouts/default.html')[1]
 page_layout = front(root / '_layouts/page.html')[1]
-for name in ['index', 'about', 'history', 'how-we-got-here', 'eels', 'help', 'news']:
+for name in ['index', 'about', 'history', 'how-we-got-here', 'eels', 'help', 'news', 'evidence', 'progress', 'map']:
     meta, body = front(root / (name + '.html'))
     content = render(body, meta)
-    if name != 'index': content = render(page_layout.replace('{{ content }}', content), meta)
+    if meta.get('layout') == 'page': content = render(page_layout.replace('{{ content }}', content), meta)
     html = render(layout.replace('{{ content }}', content), meta)
     target = out / ('index.html' if name == 'index' else name + '/index.html')
     target.parent.mkdir(parents=True, exist_ok=True)

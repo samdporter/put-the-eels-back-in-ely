@@ -4,7 +4,9 @@ Dated updates and reporting relevant to the River Great Ouse at Ely. Follow each
 
 ## 1 January 2027 — Put the eels back in Ely launches
 
-Today we launch this independent campaign for a cleaner, healthier River Great Ouse at Ely. Our first priority is to make it easier to report suspected pollution accurately and promptly. If you see a problem, note where and when it happened and [report it safely]({{ '/help/' | relative_url }}).
+Today we launch an independent campaign using Ely’s eel as a symbol for restoring the wider Great Ouse. We commit to publishing an annual local record of water quality and discharges from every outlet we identify; mapping migration barriers between Ely and the sea and checking eel-pass effectiveness; and establishing repeatable local eel monitoring with qualified conservation partners.
+
+This is a starting point, not a report of completed surveys or confirmed partnerships. See the [initial progress and migration-route inventory]({{ '/progress/' | relative_url }}) and the [sources behind our work]({{ '/evidence/' | relative_url }}). To help now, [report suspected pollution safely]({{ '/help/' | relative_url }}).
 
 ## 11 December 2026 — East Anglia river flows remained below average
 
@@ -32,4 +34,4 @@ The Environment Agency announced a GOV.UK service for reporting water pollution 
 
 ## 16 May 2024 — Ely’s eel heritage and conservation
 
-Cambridge Conservation Forum reported on Ely’s eel heritage and the decline of eels in the Cambridgeshire Great Ouse. Its account referred to an Environment Agency count of 74,452 eels at Brownshill Staunch between March and October 2022. That was a migration count at one monitoring station, not an estimate of the population at Ely. ([Cambridge Conservation Forum](https://www.cambridgeconservationforum.org.uk/2024/05/16/scientist-hopeful-for-eels-future-as-ely-celebrates/); [Environment Agency, 6 December 2022](https://www.gov.uk/government/news/bumper-year-for-eels-on-river-great-ouse))
+Cambridge Conservation Forum reported on Ely’s eel heritage and the decline of eels in the Cambridgeshire Great Ouse. Its account referred to an Environment Agency count of 74,452 eels at Brownshill Staunch between March and October 2022. That was a migration count at one monitoring station, downstream of St Ives, not an estimate of the population at Ely. ([Cambridge Conservation Forum](https://www.cambridgeconservationforum.org.uk/2024/05/16/scientist-hopeful-for-eels-future-as-ely-celebrates/); [Environment Agency, 6 December 2022](https://www.gov.uk/government/news/bumper-year-for-eels-on-river-great-ouse))

@@ -1,0 +1,31 @@
+---
+layout: default
+title: Explore the catchment
+permalink: /map/
+description: Explore the rivers, wildlife and eel stories of Ely and the wider catchment.
+---
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="{{ '/assets/css/map.css' | relative_url }}">
+<section class="map-hero"><div class="wrap"><a class="back-link" href="{{ '/' | relative_url }}">← Back to the river</a><div class="map-hero-grid"><div><p class="eyebrow">A living landscape · Ely &amp; beyond</p><h1>Follow the water.<br><em>Find the stories.</em></h1></div><p>From fen drains to the Great Ouse, explore the places, wildlife and eel history connected by water.</p></div></div></section>
+<section class="map-section wrap" aria-labelledby="explore-heading">
+  <div class="map-heading"><div><p class="eyebrow">The catchment map</p><h2 id="explore-heading">A landscape connected</h2></div><p>Select a marker to discover a story. Use the buttons to move between Ely’s local waters and the wider catchment.</p></div>
+  <div class="map-shell">
+    <div class="map-toolbar"><div><span class="toolbar-label">Explore</span><button type="button" class="map-view active" data-view="local" aria-pressed="true">South Level</button><button type="button" class="map-view" data-view="wider" aria-pressed="false">Wider catchment</button><button type="button" class="map-view" data-view="river" aria-pressed="false">Headwaters to the Wash</button></div><p>Scroll or use + / − to zoom</p></div>
+    <div id="map-fallback" class="map-fallback"><img src="{{ '/assets/images/catchment-overview.svg' | relative_url }}" alt="Overview locating the headwaters, Bedford, Ely and King’s Lynn, with the Cam and Ely Ouse and South Level boundaries."><p>Geographic overview · River lines show selected Environment Agency and OS Open Rivers reaches; they do not cover every channel.</p></div><div id="catchment-map" hidden aria-label="Interactive map of Ely and the catchment" data-base="{{ '/assets/data/' | relative_url }}"></div>
+    <div class="map-legend"><span><i class="legend-area"></i>South Level</span><span><i class="legend-wider"></i>Cam and Ely Ouse context</span><span><i class="legend-river"></i>Mapped river</span><span><i class="legend-pin"></i>Place story</span></div>
+  </div>
+  <p class="map-note" id="map-status" role="status">The shaded boundaries are Environment Agency waterbody catchments. The wider view shows the Cam and Ely Ouse management catchment, not the whole Great Ouse basin. <a href="https://environment.data.gov.uk/catchment-planning/OperationalCatchment/3414">Explore the South Level data ↗</a></p>
+  <section class="basin-overview" aria-labelledby="basin-heading">
+    <div class="place-heading"><div><p class="eyebrow">From headwaters to sea</p><h2 id="basin-heading">The bigger picture</h2></div><p>See the modelled Great Ouse drainage basin alongside the Environment Agency’s Cam and Ely Ouse and South Level catchments.</p></div>
+    <a href="{{ '/assets/images/great-ouse-basin-overview.png' | relative_url }}" aria-label="Open the Great Ouse basin overview at full size"><img src="{{ '/assets/images/great-ouse-basin-overview.png' | relative_url }}" alt="A modelled Great Ouse basin with the headwaters, Bedford, Ely and King’s Lynn marked. Environment Agency catchments and selected river reaches are overlaid."></a>
+    <p>The gold area is a HydroBASINS model, not an authoritative boundary for the managed Fens; differences in the green Environment Agency catchments reflect different methods and water-management boundaries. <a href="{{ '/assets/images/great-ouse-basin-overview.png' | relative_url }}">Open the full-size map ↗</a></p>
+    <p class="basin-attribution">This map incorporates data from the HydroSHEDS version 1 database which is © World Wildlife Fund, Inc. (2006–2022) and has been used herein under license. WWF has not evaluated the data as altered and incorporated within this map, and therefore gives no warranty regarding its accuracy, completeness, currency or suitability for any particular purpose. <a href="https://www.hydrosheds.org/products/hydrobasins">HydroBASINS information</a> · <a href="https://data.hydrosheds.org/file/technical-documentation/HydroSHEDS_TechDoc_v1_4.pdf#page=29">Licence and additional source attributions</a>.</p>
+  </section>
+  <div class="place-heading"><div><p class="eyebrow">Stories along the water</p><h2>Get to know the places</h2></div><p>Choose a place to find it on the map, or open its source to learn more.</p></div>
+  <div id="place-list" class="place-grid"></div>
+  <noscript><p>The interactive map needs JavaScript. Explore the <a href="https://environment.data.gov.uk/catchment-planning/OperationalCatchment/3414">Environment Agency’s South Level catchment data</a> directly.</p></noscript>
+  <p class="map-credit">Catchment and river data: <a href="https://environment.data.gov.uk/catchment-planning/">Environment Agency Catchment Data Explorer</a>, © Environment Agency, licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Upper river reaches: <a href="https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3104">Bedford Ouse management catchment</a>. River network: <a href="https://www.data.gov.uk/dataset/dc29160b-b163-4c6e-8817-f313229bcc23/os-open-rivers1">OS Open Rivers</a>; contains OS data © Crown copyright and database rights 2026. Map tiles © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
+</section>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="{{ '/assets/js/map-places.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/map.js' | relative_url }}"></script>

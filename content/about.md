@@ -1,19 +1,15 @@
 # About Put the eels back in Ely
 
-Put the eels back in Ely is an independent campaign for a cleaner, healthier River Great Ouse at Ely. We want people who live by, work on and enjoy the river to have clear ways to speak up about pollution and litter, and to press for better care of the waterway.
+Put the eels back in Ely is an independent campaign for the restoration of the River Great Ouse. The eel is a recognisable part of Ely’s identity and a useful symbol for the wider work rivers need: cleaner water, connected habitat and wildlife able to thrive.
 
-## Why this river matters
+## What we will do
 
-The Great Ouse runs through the heart of Ely, a city whose history and identity are closely tied to eels. The European eel is now classed as critically endangered; on the Great Ouse, eel passes have helped young eels move upstream past barriers and enabled monitoring ([Environment Agency](https://www.gov.uk/government/news/eels-have-arrived-at-the-great-ouse)).
+1. **Track water quality and discharges each year.** We will publish a local summary covering available water-quality evidence and every outlet we have identified, with the source, date and gaps made clear.
+2. **Map barriers to eel migration.** We will build an inventory along the river route from Ely to the sea, record known eel passes and assess their effectiveness where evidence is available.
+3. **Establish repeatable local eel monitoring.** We will seek to agree a consistent method with qualified conservation partners, then publish the method, results and limits.
 
-## What we are asking for
-
-- Less pollution entering the river, with incidents reported promptly and investigated by the responsible authorities.
-- Cleaner riverbanks and waterside paths, with litter dealt with safely and responsibly.
-- Practical protection and restoration of river habitat, including attention to eel migration.
-- Clear, accessible information for local people about river condition and action taken.
+These are campaign commitments, not claims that monitoring or surveys are already under way. The [progress page]({{ '/progress/' | relative_url }}) shows what is known and what remains to be checked; the [evidence page]({{ '/evidence/' | relative_url }}) links to source material.
 
 ## How we work
 
-This is an independent local campaign. We share sourced information, encourage residents to report what they see, and support practical action for the river. We do not speak on behalf of public authorities, water companies or conservation organisations. Please use the links on this site to check original sources and report incidents to the appropriate organisation.
-
+We share sourced information, encourage safe reporting to the responsible organisations, and support practical action for the river. We do not speak on behalf of public authorities, water companies or conservation organisations.
